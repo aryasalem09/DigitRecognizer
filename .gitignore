@@ -1,0 +1,12 @@
+target/
+out/
+*.iml
+
+.idea/
+.vscode/
+
+data/*
+!data/.gitkeep
+
+models/*
+!models/.gitkeep
